@@ -42,6 +42,6 @@ repos:
       - id: check-yaml
   #GitLeaks
   - repo: https://github.com/zricethezav/gitleaks
-    rev: v8.23.1
+    rev: v8.29.1
     hooks:
       - id: gitleaks
